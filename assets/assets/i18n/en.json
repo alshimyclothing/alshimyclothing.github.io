@@ -1,0 +1,8 @@
+{
+  "app_name": "Store Manager",
+  "login": "Sign in",
+  "pos": "Point of Sale",
+  "inventory": "Inventory & Models",
+  "finance": "Treasury & Expenses",
+  "reports": "Reports & Net Profit"
+}
