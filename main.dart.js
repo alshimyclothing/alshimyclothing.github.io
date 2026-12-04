@@ -71263,62 +71263,60 @@ if(s!=null)s.aS(0)
 $.ag.jW(this)
 this.aW()},
 vf(a){if(a===B.dz)this.ll()},
-ll(){var s=0,r=A.u(t.H),q,p=2,o=[],n=this,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1
-var $async$ll=A.v(function(a2,a3){if(a2===1){o.push(a3)
+ll(){var s=0,r=A.u(t.H),q,p=2,o=[],n=this,m,l,k,j,i,h,g,f,e,d,c,b,a,a0
+var $async$ll=A.v(function(a1,a2){if(a1===1){o.push(a2)
 s=p}for(;;)switch(s){case 0:if(n.c==null){s=1
 break}f=A.cl(n.gcm().c3(0,$.dN(),t.g))
 if(f==null){s=1
-break}if(f.f)e=f.e||f.r.n(0,"view_profits_and_safe")
-else e=!1
-m=e
+break}m=f.e
 p=4
 s=m?7:8
 break
 case 7:l=B.o.V(new A.bp(Date.now(),0,!1).fg(),0,10)
-d=$.ay()
-c=d.b
-c===$&&A.a()
+e=$.ay()
+d=e.b
+d===$&&A.a()
 s=9
-return A.j(c.be("v_pnl").c8(0,"effective_sales, net_profit_available").di("day",l).lE(),$async$ll)
-case 9:k=a3
-d=d.b.be("customers").c8(0,"credit_balance")
+return A.j(d.be("v_pnl").c8(0,"effective_sales, net_profit_available").di("day",l).lE(),$async$ll)
+case 9:k=a2
+e=e.b.be("customers").c8(0,"credit_balance")
 s=10
-return A.j(A.el(d.fl(d.fE("deleted_at","is.null")),d.$ti.c),$async$ll)
-case 10:j=a3
+return A.j(A.el(e.fl(e.fE("deleted_at","is.null")),e.$ti.c),$async$ll)
+case 10:j=a2
 i=0
-for(d=J.aa(j);d.p();){h=d.gE(d)
-c=i
-b=A.bd(J.i(h,"credit_balance"))
-i=c+(b==null?0:b)}d=k
-d=A.bd(d==null?null:J.i(d,"effective_sales"))
-if(d==null)d=null
-n.x=d==null?0:d
-d=k
-d=A.bd(d==null?null:J.i(d,"net_profit_available"))
-if(d==null)d=null
-n.y=d==null?0:d
+for(e=J.aa(j);e.p();){h=e.gE(e)
+d=i
+c=A.bd(J.i(h,"credit_balance"))
+i=d+(c==null?0:c)}e=k
+e=A.bd(e==null?null:J.i(e,"effective_sales"))
+if(e==null)e=null
+n.x=e==null?0:e
+e=k
+e=A.bd(e==null?null:J.i(e,"net_profit_available"))
+if(e==null)e=null
+n.y=e==null?0:e
 n.z=i
 case 8:p=2
 s=6
 break
 case 4:p=3
-a0=o.pop()
+a=o.pop()
 s=6
 break
 case 3:s=2
 break
 case 6:p=12
-d=$.ay().b
-d===$&&A.a()
+e=$.ay().b
+e===$&&A.a()
 s=15
-return A.j(d.be("v_low_stock").c8(0,"id").iX(200),$async$ll)
-case 15:g=a3
+return A.j(e.be("v_low_stock").c8(0,"id").iX(200),$async$ll)
+case 15:g=a2
 n.Q=J.aQ(g)
 p=2
 s=14
 break
 case 12:p=11
-a1=o.pop()
+a0=o.pop()
 s=14
 break
 case 11:s=2
@@ -71329,8 +71327,7 @@ case 2:return A.q(o.at(-1),r)}})
 return A.t($async$ll,r)},
 P(a){var s,r,q,p,o,n,m=this,l=null,k=m.gcm(),j=A.cl(k.eG($.dN(),t.g))
 if(j==null||!m.as)return B.bF
-if(j.f)s=j.e||j.r.n(0,"view_profits_and_safe")
-else s=!1
+s=j.e
 k=A.cl(k.eG($.hF(),t.hp))
 r=k==null?l:k.a
 k=new A.beC(r==null?"\u062c.\u0645":r)
