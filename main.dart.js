@@ -86229,7 +86229,7 @@ r.toString
 d.push(k.qM("\u0631\u0642\u0645 \u0627\u0644\u062d\u0633\u0627\u0628",r))}r=i.Q
 if(r>0)d.push(k.qM("\u0622\u062c\u0644",B.j.U(B.j.a0(r/100*100)/100,2)+" "+p))
 d.push(B.nT)
-d.push(A.x(i.ch,j,j,j,j,j,B.eH.jq(14),B.ci,j,j))
+d.push(A.x(i.ch,j,j,j,j,j,B.eH.jq(i.db?13:14),B.ci,j,j))
 d.push(B.iA)
 d.push(A.x("\u0634\u0643\u0631\u064b\u0627 \u0644\u062a\u0633\u0648\u0642\u0643\u0645 \u0645\u0639\u0627\u0646\u0627",j,j,j,j,j,B.eH.jq(14),B.ci,j,j))
 r=B.m.X(i.CW)
