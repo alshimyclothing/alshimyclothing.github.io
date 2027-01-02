@@ -1,0 +1,19 @@
+{
+  "name": "إدارة المحل - الشيمي",
+  "short_name": "إدارة المحل",
+  "description": "نظام إدارة محل الملابس ونقطة البيع",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#FAFBFD",
+  "theme_color": "#1A56DB",
+  "orientation": "any",
+  "icons": [
+    {"src": "icons/Icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/Icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/Icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "icons/Icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
